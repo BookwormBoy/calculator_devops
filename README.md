@@ -405,4 +405,5 @@ This project demonstrates an end-to-end CI/CD workflow for a Spring Boot REST AP
 
 By integrating GitHub, Jenkins, Maven, Docker, Docker Hub, Docker Compose, and Nginx, it automates application building, testing, container image publishing, deployment, health verification, and email notifications.
 
-The resulting workflow demonstrates automated software delivery, container orchestration, application health monitoring, and repeatable deployment using the tools covered in the Software Production Engineering course.
+The resulting workflow demonstrates automated software delivery, container orchestration, application health monitoring, and repeatable deployment using the tools covered in the Software Production Engineering course. 
+
